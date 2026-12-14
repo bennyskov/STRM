@@ -37,7 +37,7 @@ Use this agent for routine project alignment, maintenance, and implementation wo
 Do not treat the following as project inputs unless explicitly requested:
 
 - Paths: `.archive/`, `.git/`, `.vs/`, `bin/`, `credentials/`, `data/`, `logs/`, `logs-Copy/`, `node_modules/`, `obj/`, `packages/`, `swql/`, `temp/`, `TestResults/`
-- Files: `.DS_Store`, `.gitignore`, `.vscode/settings.json`, `Copilot-Processing.md`, `desktop.ini`, `thumbs.db`
+- Files: `.DS_Store`, `.github/docs/strm-processing-log.document.md`, `.github/docs/strm-saved-prompt.document.md`, `.gitignore`, `.vscode/settings.json`, `Copilot-Processing.md`, `desktop.ini`, `thumbs.db`
 
 ## **1.4 Standard file references**
 
@@ -45,7 +45,6 @@ Do not treat the following as project inputs unless explicitly requested:
 - `.github/instructions/`
 - `.github/docs/`
 - `.github/skills/`
-- `.github/prompts/` for legacy prompt compatibility only; prefer `.github/skills/` for reusable workflows
 - `.github/instructions/copilot-standard.instructions.md` for the compact STRM layout standard
 - `.github/docs/strm-objective.document.md` as the primary project objective file
 
@@ -70,7 +69,7 @@ When asked to produce a worklog entry after actions, output a JSON object with k
 
 ### **1.5.3 File structure advice**
 
-When advising on where to place new code or docs, use the current project objective document. Never suggest adding content into ignored directories. Return concise rationale per suggestion.
+When advising on where to place new code or docs, use `.github/docs/frwk-ai-library-structure-guide.document.md` (if present) and the current project objective documents. Never suggest adding content into ignored directories. Return concise rationale per suggestion.
 
 ### **1.5.4 Project summarization**
 
