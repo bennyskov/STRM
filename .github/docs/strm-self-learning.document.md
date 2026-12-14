@@ -1,6 +1,6 @@
 # **1. Hermes Learning Model**
 
-In `STRM`, "learning" means breaking out of the usual stateless AI pattern. Instead of forgetting everything after a session ends, Hermes keeps a persistent learning loop that improves over time.
+In Hermes Agent, "learning" means breaking out of the usual stateless AI pattern. Instead of forgetting everything after a session ends, Hermes keeps a persistent learning loop that improves over time.
 
 The system turns successful work into reusable procedures. It captures what worked, refines it, and retrieves it later when similar tasks appear.
 
